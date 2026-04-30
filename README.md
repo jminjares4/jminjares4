@@ -1,51 +1,9 @@
-<!-- ```c 
-/* jminjares4 GitHub Page */
-#include <stdio.h>
-#include <stdlib.h>
-
-/* Degree enumeration */
-typedef enum { ASEE, BSEE, MSCpE } degree_t;
-
-/* Contact data structure */
-typedef struct{
-    char email[32];
-    char linkedin[64];
-    char github[32];
-} contact_t;
-
-/* Info data structure */
-typedef struct{
-    char name[32];
-    degree_t degree;
-    contact_t contact;
-} info_t;
-
-int main(int argc, char **argv)
-{
-    /* Store data */
-    info_t jminjares4 = { .name = "Jesus Minjares",
-                          .degree = MSCpE,
-                          .contact.email = "jminjares4@miners.utep.edu",
-                          .contact.linkedin = "https://www.linkedin.com/in/jesusminjares",
-                          .contact.github = "https://github.com/jminjares4"
-                        };
-    /* Print data */
-    printf("Name: %s\n", jminjares4.name);
-    printf("Degree: %d\n", jminjares4.degree);
-    printf("Email: %s\n", jminjares4.contact.email);
-    printf("LinkedIn: %s\n", jminjares4.contact.linkedin);
-    printf("GitHub: %s\n", jminjares4.contact.github);
-
-    return EXIT_SUCCESS;
-}
-``` -->
-
 ```rust
 /* jminjares4 GitHub Page */
 
 /* Degree enumeration */
 #[derive(Debug)]
-enum Degree { ASEE, BSEE, MSCPE, MSAI,}
+enum Degree { ASEE, BSEE, MSCPE, }
 
 /* Contact data structure */
 #[derive(Debug)]
@@ -67,9 +25,9 @@ fn main () {
     /* Store data */
     let jminjares4 = Info {
         name: String::from("Jesus Minjares"),
-        degree: Degree::MSAI,
+        degree: Degree::MSCPE,
         contact: Contact { 
-                    email: String::from("jesusminjaresjr@gmail.com"), 
+                    email: String::from("jminjares4@miners.utep.edu"), 
                     linkedin: String::from("https://www.linkedin.com/in/jesusminjares"),
                     github: String::from("https://github.com/jminjares4"), 
                 },
@@ -140,8 +98,5 @@ Weclome to my GitHub Page! I am an **`embedded software engineer`** @ Sandia Nat
 [![Jminjares4's github stats](https://github-readme-stats.vercel.app/api?username=jminjares4&theme=react&count_private=true&hide_border=false)](https://github.com/jminjares4)
 
 ## **Contact**
-[![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white&style=flat)](mailto:jminjares4@miners.utep.edu)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/jesusminjares) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&style=flat)](https://github.com/jminjares4) [![Linktree](https://img.shields.io/badge/linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white&style=flat)](https://linktr.ee/JesusMinjares)
-[![Resume Badge](https://img.shields.io/static/v1?label=&message=Resume&color=grey&logo=Github)](https://jminjares4.github.io/resume/)
-
-
-
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jesusminjaresjr@gmail.com)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/jesusminjares) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&style=flat)](https://github.com/jminjares4)
+[![Resume Badge](https://img.shields.io/static/v1?label=&message=Resume&color=grey&logo=Github)](https://jminjares4.github.io/resume/) [![Portfolio](https://img.shields.io/badge/Portfolio-⚡_View_Site-orange?style=flat&labelColor=blue)](https://jminjares4.github.io/Jesus-Minjares-Portfolio/)
