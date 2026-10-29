@@ -98,5 +98,5 @@ Currently pursuing an **M.S. in Artificial Intelligence** at UT Austin, working 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jesusminjaresjr@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesusminjares)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/jminjares4)
-[![Resume](https://img.shields.io/badge/Resume-grey?style=flat&logo=github&logoColor=white)](https://jminjares4.github.io/resume/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-orange?style=flat&logo=githubpages&logoColor=white)](https://jminjares4.github.io/Jesus-Minjares-Portfolio/)
+<!--[![Resume](https://img.shields.io/badge/Resume-grey?style=flat&logo=github&logoColor=white)](https://jminjares4.github.io/resume/)-->
+<!--[![Portfolio](https://img.shields.io/badge/Portfolio-orange?style=flat&logo=githubpages&logoColor=white)](https://jminjares4.github.io/Jesus-Minjares-Portfolio/) -->
